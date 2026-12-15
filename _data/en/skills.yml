@@ -13,6 +13,7 @@
     - R
     - PHP
     - Shell Script
+    - GDScript
 
 - group: Back-end
   items:
@@ -40,6 +41,10 @@
     - D3.js
     - Cytoscape.js
     - Video recording
+
+- group: Game development
+  items:
+    - Godot
 
 - group: Databases
   items:

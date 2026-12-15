@@ -63,8 +63,30 @@
       - name: Web demo
         note: Flutter Web build on S3 + CloudFront
 
+- name: Coffee'n'Click
+  period: Dec 2026
+  status: Micro Jam 071 · 48 h
+  image: /assets/images/coffeenclick.png
+  image_fit: cover
+  image_pixelated: true
+  url: https://juniorrek.itch.io/coffeenclick
+  summary: >-
+    A <strong>pixel-art point-and-click game made in 48 hours</strong> by a team
+    of three for Micro Jam 071 (theme: Coffee). You work late on an old
+    computer, solving minigames to pay a bill each night, while a
+    <strong>caffeine meter controls your cursor</strong>: too little and it
+    drifts and lags, too much and it shakes. My part included the
+    caffeine-driven virtual cursor, the game state and shop, virus pop-ups,
+    the day cycle and English/Portuguese localization.
+  tech: [Godot, GDScript]
+  links:
+    - label: Play in the browser
+      url: https://juniorrek.itch.io/coffeenclick
+    - label: Micro Jam 071
+      url: https://itch.io/jam/micro-jam-071
+
 - name: Artemis
-  period: 
+  period:
   image: /assets/images/artemisLogo.png
   image_fit: cover
   image_position: left

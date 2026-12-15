@@ -151,9 +151,12 @@ layout: default
             <div class="col-lg-4 col-md-6 col-12 mb-4">
                 <div class="card project-card">
                     <a class="mb-3" href="{{ project.url | relative_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                        <span class="featuredImage rounded"
+                        <span class="featuredImage rounded{% if project.image_pixelated %} pixelated{% endif %}"
                               style="background-image: url('{{ project.image | relative_url }}'); background-size: {{ project.image_fit | default: 'cover' }}; background-position: {{ project.image_position | default: 'center' }};"></span>
                     </a>
+                    {%- if project.status and project.status != "" %}
+                    <span class="status-pill">{{ project.status }}</span>
+                    {%- endif %}
                     {%- if project.period and project.period != "" %}
                     <span class="date">{{ project.period }}</span>
                     {%- endif %}
