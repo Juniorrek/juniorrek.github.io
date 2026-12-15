@@ -9,6 +9,7 @@
     - SQL
     - XML
     - C/C++
+    - C#
     - Lua
     - R
     - PHP
@@ -45,6 +46,10 @@
 - group: Desenvolvimento de jogos
   items:
     - Godot
+    - Unity
+    - LÖVE (Love2D)
+    - GameMaker
+    - SDL
 
 - group: Bancos de dados
   items:
