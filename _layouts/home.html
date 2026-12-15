@@ -148,7 +148,7 @@ layout: default
         <div class="row project-grid">
             {%- for project in locale.projects %}
             {%- unless project.featured %}
-            <div class="col-lg-4 col-md-6 col-12 mb-4">
+            <div class="col-md-6 col-12 mb-4">
                 <div class="card project-card">
                     <a class="mb-3" href="{{ project.url | relative_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
                         <span class="featuredImage rounded{% if project.image_pixelated %} pixelated{% endif %}"
