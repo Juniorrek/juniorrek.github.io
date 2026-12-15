@@ -75,10 +75,8 @@
     até tarde num computador antigo, resolvendo minijogos para pagar uma conta
     por noite, enquanto um <strong>medidor de cafeína controla o seu
     cursor</strong>: com pouca cafeína ele desliza e atrasa, com muita ele
-    treme. Minha parte incluiu o cursor virtual guiado pela cafeína, o estado
-    do jogo e a loja, os pop-ups de vírus, o ciclo de dias e a localização em
-    inglês e português.
-  tech: [Godot, GDScript]
+    treme. Trabalhei na <strong>programação e na pixel art</strong>.
+  tech: [Godot, GDScript, Pixel art]
   links:
     - label: Jogar no navegador
       url: https://juniorrek.itch.io/coffeenclick
