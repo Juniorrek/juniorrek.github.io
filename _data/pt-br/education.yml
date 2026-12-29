@@ -38,6 +38,8 @@ items:
       meta: "Orientação: Prof. Dr. Razer Anthom Nizer Rojas Montaño"
       tech: [Scrum, Flutter, Spring Boot]
       links:
+        - label: Ler o trabalho
+          url: https://acervodigital.ufpr.br/handle/1884/109417
         - label: Ver o app em Projetos
           url: "#projects"
 

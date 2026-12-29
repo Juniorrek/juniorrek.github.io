@@ -37,6 +37,8 @@ items:
       meta: "Advisor: Prof. Dr. Razer Anthom Nizer Rojas Montaño"
       tech: [Scrum, Flutter, Spring Boot]
       links:
+        - label: Read the paper
+          url: https://acervodigital.ufpr.br/handle/1884/109417
         - label: See the app in Projects
           url: "#projects"
 
