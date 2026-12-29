@@ -25,6 +25,8 @@
       url: https://github.com/Juniorrek/papapreco/releases/tag/v1.0.0
     - label: Código no GitHub
       url: https://github.com/Juniorrek/papapreco
+    - label: Ler o trabalho
+      url: https://acervodigital.ufpr.br/handle/1884/109417
   cases:
     - id: case-aws
       title: Na AWS, dimensionado para hoje e com caminho para escalar
