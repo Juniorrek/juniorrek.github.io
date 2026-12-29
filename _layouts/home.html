@@ -150,10 +150,19 @@ layout: default
             {%- unless project.featured %}
             <div class="col-md-6 col-12 mb-4">
                 <div class="card project-card">
+                    {%- comment -%} A private project has no url, and may have an icon instead of an image. {%- endcomment -%}
+                    {%- if project.image %}
+                    {%- if project.url %}
                     <a class="mb-3" href="{{ project.url | relative_url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    {%- else %}
+                    <div class="mb-3">
+                    {%- endif %}
                         <span class="featuredImage rounded{% if project.image_pixelated %} pixelated{% endif %}"
                               style="background-image: url('{{ project.image | relative_url }}'); background-size: {{ project.image_fit | default: 'cover' }}; background-position: {{ project.image_position | default: 'center' }};"></span>
-                    </a>
+                    {%- if project.url %}</a>{% else %}</div>{% endif %}
+                    {%- elsif project.icon %}
+                    <span class="featuredImage project-icon rounded mb-3" aria-hidden="true"><i class="fa {{ project.icon }}"></i></span>
+                    {%- endif %}
                     {%- if project.status and project.status != "" %}
                     <span class="status-pill">{{ project.status }}</span>
                     {%- endif %}
@@ -161,7 +170,11 @@ layout: default
                     <span class="date">{{ project.period }}</span>
                     {%- endif %}
                     <h3 class="project-title">
+                        {%- if project.url %}
                         <a href="{{ project.url | relative_url }}" target="_blank" rel="noopener">{{ project.name }}</a>
+                        {%- else %}
+                        {{ project.name }}
+                        {%- endif %}
                     </h3>
                     {%- if project.summary and project.summary != "" %}<p class="project-summary">{{ project.summary }}</p>{%- endif %}
                     {%- include tech-tags.html tech=project.tech -%}

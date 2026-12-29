@@ -12,7 +12,7 @@ Usage: {% include switches.html class="..." %}
        hreflang="{{ entry.hreflang | default: entry.code }}"
        lang="{{ entry.hreflang | default: entry.code }}"
        {% if entry.code == lang %}aria-current="true"{% endif %}
-       title="{{ entry.name }}"><span class="lang-flag" aria-hidden="true">{{ entry.flag }}</span> {{ entry.short }}</a>
+       title="{{ entry.name }}"><img class="lang-flag" src="{{ entry.flag | relative_url }}" alt="" width="20" height="14"> {{ entry.short }}</a>
     {%- endfor %}
 </nav>
 {%- endif %}

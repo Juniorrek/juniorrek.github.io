@@ -20,13 +20,13 @@ languages:
     hreflang: en      # value used for <html lang> and hreflang
     name: English
     short: EN
-    flag: "🇺🇸"
+    flag: /assets/images/flags/us.svg # not an emoji: Windows has no flag emoji
     url: /
   - code: pt-br
     hreflang: pt-BR
     name: Português (Brasil)
     short: PT-BR
-    flag: "🇧🇷"
+    flag: /assets/images/flags/br.svg
     url: /pt-br/
 
 # Build settings

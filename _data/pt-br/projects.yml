@@ -64,6 +64,17 @@
       - name: Demo web
         note: Build Flutter Web no S3 + CloudFront
 
+# Private and in progress: no url, links or image yet. `icon` (Font Awesome)
+# stands in for the image; replace it with `image` when the logo is ready.
+- name: Análise e Inventário Florestal
+  period: 2026
+  status: Em desenvolvimento
+  icon: fa-tree
+  summary: >-
+    Faz o <strong>inventário florestal</strong>, com coleta de dados em campo, e
+    a <strong>análise</strong> dele: quais áreas rendem mais ou menos, onde ficam
+    e quanto isso vale em reais. Mais detalhes em breve.
+
 - name: Coffee'n'Click
   period: Dez 2026
   status: Micro Jam 071 · 48 h

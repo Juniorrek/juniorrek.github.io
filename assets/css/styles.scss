@@ -199,9 +199,9 @@ html.game-locked .game-link {
 }
 
 .lang-flag {
-	font-size: 13px;
-	line-height: 1;
-	font-family: "Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+	width: 20px;
+	height: 14px;
+	vertical-align: -2px;
 }
 
 .lang-option {
@@ -534,6 +534,16 @@ section {
 	background-position: center;
 	background-repeat: no-repeat;
 	border: 1px solid $border;
+}
+
+// Stands in for the image while a project has none.
+.featuredImage.project-icon {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: $accent-soft;
+	color: $accent;
+	font-size: 72px;
 }
 
 .rounded {
